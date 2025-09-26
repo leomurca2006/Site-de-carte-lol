@@ -1,0 +1,307 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.presentation-section{
+    display: flex;
+    background-image: url(fond-orange.png);
+    border-radius: 10px;
+
+}
+
+.Titre_du_site{
+    font-size: 20px;
+    color: gold;
+    text-align: center;
+    width: calc(100%/3);
+}
+
+.Titre_du_site:hover{
+    text-shadow: 4px 4px red;
+}
+
+.logo{
+    width: calc(100%/3);
+}
+.barre-de-recherche{
+    width: calc(100%/3);
+    text-align: end;
+    align-content: center;
+}
+.Menu-déroulant{
+    display: flex;
+    
+}
+
+
+
+.topnav {
+  overflow: hidden;
+  background-color: #e9e9e9;
+  width: 100%;
+  display: flex;
+  border-radius: 10px;
+}
+
+/* parametre du menu déroulant */
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+ /*Change la couleur lorsque la souris est sur le menu déroulant*/
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+} 
+
+
+.topnav input[type=text] {
+  float: right;
+  padding: 6px;
+  border: none;
+  margin-top: 8px;
+  margin-right: 16px;
+  font-size: 17px;
+}
+
+.Ma-collection{
+    width: calc(100%/10);
+}
+.Profil{
+    width: calc(100%/10);
+}
+
+.ADC{
+    width: calc(100%/10);
+}
+
+.Support{
+    width: calc(100%/10);
+}
+
+.Midlanner{
+    width: calc(100%/10);
+}
+
+.Jungler{
+    width: calc(100%/10);
+}
+
+.Toplanner{
+    width: calc(100%/10);
+}
+
+.Connecter{
+    width: calc(100%/10);
+}
+
+.Nous-contacter{
+    width: calc(100%/10);
+}
+
+.Nos-réseaux{
+    width: calc(100%/10);
+}
+/* sur index */
+.Mes-cartes{
+    border-radius: 100px;
+    justify-content: flex-end;
+
+}
+/*Répartition de l'espace pour les cartes et la description*/
+.Mid{
+    display: flex;
+    justify-content: space-evenly;
+    place-items: center;
+    padding: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border: 2px;
+} 
+
+
+.réseaux{
+    text-align: center;
+    font-size: 48px;
+}
+
+.Contacter{
+    text-align: center;
+    font-size: 48px;
+}
+
+.card-Mid {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+  background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+
+}
+
+
+.container {
+    display: flex;
+    margin: 15px;
+    padding: 15px;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-image: url(Fond-de-carte.png);
+  h4{
+    color: red;
+  }
+  p{
+    text-align: center;
+  }
+}
+.card-ADC {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+    background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+
+}
+
+.card-TOP {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+    background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+
+}
+
+.card-Jungler {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+    background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+
+}
+.card-Support {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+    background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+
+.card-préférée {
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 20px;
+    background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+
+}
+.titre-profil{
+    display: flex;
+    text-align: center;
+    width: 100%;
+    color: white;
+    font-size: 30px;
+}
+.nom-lol{
+    font-size: 24px;
+    color: white;
+}
+.X-carte{
+    font-size: 24px;
+    color: white;
+
+}
+
+.Ma-collection-de-cartes{
+  display: flex;
+  margin: 20px;
+  background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+border-radius: 100px;
+}
+
+.assasin{
+img{
+    border: 2px solid black;
+}
+}
+.Ma-collection-de-cartes-manquantes{
+display: flex;width: 50%;
+  margin: 20px;
+  background-image: url(fond-orange.png);
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 100px;
+}
+.Mage{
+border-radius: 1000px;
+filter: grayscale(100%);
+}
+.cartes-là{
+font-size: 24px;
+background-color: #FF964F;
+}
+.cartes-pas-là{
+    font-size: 24px;
+    background-color: aqua;
+}
+
+.connecteur{
+    margin: 20px;
+    text-align: center;
+    size: 200px;
+    padding: 40px;
+    border: 1px solid black;
+    background: #F1F1F1;
+    float: left;
+    width: 20%;
+    clear: both;
+
+
+}
+.parlement{
+    color: white;
+    box-sizing: border-box;
+
+}
+.ABC{
+  color: white;
+  text-decoration: underline blue;
+}
+.ABCD{
+  color: white;
+  text-decoration: underline blue;
+}
+
+.ABCDE{
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  border-radius: 5  px;
+  height: 50px;
+  background-image: url(fond-orange.png);
+    width: 100%;
+
+}
